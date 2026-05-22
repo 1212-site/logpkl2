@@ -1,0 +1,6 @@
+{
+  "name": "Pertamina Logbook",
+  "description": "Sistem Manajemen Logbook Magang Pertamina EP terintegrasi AI dengan fitur penyusunan laporan otomatis, persetujuan pembimbing, dan pelacakan keikutsertaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
